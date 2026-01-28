@@ -1,6 +1,6 @@
 Welcome to the CiThruS2 wiki! Here you can find documentation and instructions on how to use CiThruS2.
 
-Select a page from the sidebar to get started.
+You should first have a look at the [Getting Started page](https://github.com/ultravideo/CiThruS2/wiki/Getting-Started) to set up CiThruS2.
 
 ## Discord
 
