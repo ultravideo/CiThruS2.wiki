@@ -1,0 +1,9 @@
+## Video capture
+CiThruS2 can capture video data and either stream it as an HEVC encoded RTP stream or save it as individual PNG frames. Both color and depth data can be captured. The system requires external dependencies, which can be obtained using the setup script. HEVC encoding requires Kvazaar, RTP streaming requires uvgRTP and saving PNG files requires fpng.
+
+To access the video streaming menu, open the main menu by pressing ESC on the keyboard and then select "Video Capture." From there, you can adjust the settings to your liking and press "Start Capture" to start video capture. You can select whether to stream or save the video data using the Mode switch.
+
+Depth data can be included with the color data by using the View Synthesis menu instead of the Video Capture menu. The view synthesis data also includes timestamps, the positions, rotations and fields of view of the cameras, and the range of the depth data. This additional data is embedded into SEI messages of type User Data Unregistered alongside the video stream. The view synthesis functionality is currently tied to a specific occlusion removal use case, so it is unfortunately not the most convenient for general data capture.
+
+## Data pipelines
+The code of CiThruS2 includes a highly extensible data pipeline module which can be used to construct your own data pipelines and extract data in exactly the format you need. Creating your own pipelines will require extending the CiThruS2 code. You can use the existing pipeline setups in ViewSynthesizer.cpp and VideoTransmitter.cpp as reference for how to implement your own.
