@@ -1,0 +1,9 @@
+In addition to streaming data out of CiThruS2, some data can also be received into the environment.
+
+If the existing data importing features are not what you need, you can also implement other methods yourself by using the pipeline module. This will require some programming. See the [Pipeline Module page](https://github.com/ultravideo/CiThruS2/wiki/Pipeline-Module) for more information.
+
+## Receiving video data
+
+CiThruS2 can receive video data as an HEVC encoded RTP stream. The video can be displayed on an Unreal Engine texture and placed anywhere in the environment. The system requires external dependencies. If you are using a packaged build, all the dependencies are always included, but if you are building from source, they are optional and must be obtained by running the setup script (see [Getting Started](https://github.com/ultravideo/CiThruS2/wiki/Getting-Started)). HEVC decoding requires OpenHEVC and receiving the RTP stream requires uvgRTP.
+
+Currently, receiving video is only used for the view synthesis system. To access the view synthesis menu while the simulation is running, open the main menu by pressing ESC on the keyboard and then select "View Synthesis." From there, you can adjust the settings to your liking and press "Start Capture" to start video capture. As CiThruS2 starts capturing video, it also starts listening for input video from the IP address specified in the menu. The port is the specified destination port minus one, because the destination port itself is reserved for video transmission. The view synthesis system uses multiple video streams, each of which uses its own port around the given port. For example, if you specify 12300 as the destination port, CiThruS2 will transmit two different HEVC RTP streams to ports 12300 and 12301 and receive a HEVC RTP stream from port 12299. The received video stream will be decoded and displayed next to the view synthesis menu in the square area under the text "Synthesis Result."
