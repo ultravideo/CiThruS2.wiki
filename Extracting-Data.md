@@ -1,5 +1,5 @@
 ## Video capture
-CiThruS2 can capture video data and either stream it as an HEVC encoded RTP stream or save it as individual PNG frames. Both color and depth data can be captured. The system requires external dependencies, which can be obtained by running the setup script. HEVC encoding requires Kvazaar, RTP streaming requires uvgRTP and saving PNG files requires fpng.
+CiThruS2 can capture video data and either stream it as an HEVC encoded RTP stream or save it as individual PNG frames. Both color and depth data can be captured. The system requires external dependencies. If you are using a packaged build, all the dependencies are always included, but if you are building from source, they are optional and must be obtained by running the setup script (see [Getting Started.](https://github.com/ultravideo/CiThruS2/wiki/Getting-Started)). HEVC encoding requires Kvazaar, RTP streaming requires uvgRTP and saving PNG files requires fpng.
 
 To access the video streaming menu, open the main menu by pressing ESC on the keyboard and then select "Video Capture." From there, you can adjust the settings to your liking and press "Start Capture" to start video capture. You can select whether to stream or save the video data using the Mode switch.
 
