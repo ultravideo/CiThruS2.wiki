@@ -14,7 +14,7 @@ Building CiThruS2 from the source code involves installing dependencies and runn
 
 We recommend running CiThruS2 in Windows 11, but it should also work in 10.
 
-To use the environment on Windows, you must first make sure Unreal Engine 5.6, CMake, PowerShell, and Visual Studio 2022 are installed on your computer. Then, run the `setup.cmd` script.
+To use the environment on Windows, you must first make sure Unreal Engine 5.6, CMake, PowerShell, and Visual Studio 2022 or 2026 are installed on your computer. Then, run the `setup.cmd` script.
 
 ### Linux
 
