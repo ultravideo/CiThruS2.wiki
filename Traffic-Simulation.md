@@ -1,8 +1,10 @@
-CiThruS2 currently includes simulated cars, pedestrians, and cyclists. Trams are also partially supported, but they use a placeholder model. All traffic participants obey traffic lights and yield when appropriate.
+CiThruS2 currently includes simulated cars, pedestrians, and cyclists. Trams are also partially supported, but they use an unfinished model. All traffic participants obey traffic lights and yield when appropriate.
 
 ## General
 
-Traffic controls can be found under the Traffic tab in the main menu, which can be opened with ESC. You can adjust the number of different traffic participants there.
+Traffic controls can be found under the Traffic Simulation tab in the main menu, which can be opened with ESC. You can adjust the number of different traffic participants there and select a traffic seed. Using a specific seed will generate the same traffic every time, but by default, the seed is randomized.
+
+You can also lock the simulation frame rate in this menu. This is useful if you want to capture data at a constant frame rate, but the simulation is too slow or unstable to stay at that frame rate the whole time. With a locked frame rate, the simulation advances at a constant time interval, which ensures that the captured data can be played back at the exact desired frame rate no matter how long it actually took to run the simulation. 
 
 If you build CiThruS2 from source, you can access the environment in the Unreal Editor, where you can make larger adjustments to the traffic. All the traffic is managed by an actor called TrafficController. You can find it in the editor and change its settings to control what kind of cars, pedestrians, cyclists and trams are included in the simulation. You can also create your own traffic participants and connect them to the simulation here.
 
