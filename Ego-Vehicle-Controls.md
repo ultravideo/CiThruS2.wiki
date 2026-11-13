@@ -1,17 +1,20 @@
 Currently, the only available ego vehicle is a car.
 
 ## Car controls
-| Key        | Action                                         |
-| ---------- | ---------------------------------------------- |
-| W          | Accelerate                                     |
-| S          | Brake                                          |
-| A          | Steer left                                     |
-| D          | Steer right                                    |
-| Left Shift | Cruise control (maintain current speed)        |
-| Left Ctrl  | Toggle reverse                                 |
-| Spacebar   | Handbrake                                      |
-| V          | Toggle between external and internal viewpoint |
-| Backspace  | Reset vehicle to starting point                |
+| Key        | Action                                           |
+| ---------- | ------------------------------------------------ |
+| W          | Accelerate                                       |
+| S          | Brake                                            |
+| A          | Steer left                                       |
+| D          | Steer right                                      |
+| Left Shift | Cruise control (maintain current speed)          |
+| Left Ctrl  | Toggle reverse                                   |
+| Spacebar   | Handbrake                                        |
+| F          | Toggle between automatic and manual transmission |
+| Q          | Manual shift gear down                           |
+| E          | Manual shift gear up                             |
+| V          | Toggle between external and internal viewpoint   |
+| Backspace  | Reset vehicle to starting position               |
 
 ## Generic hotkeys
 | Key    | Action                     |
